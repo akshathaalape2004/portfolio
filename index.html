@@ -3,17 +3,34 @@
 <head>
     <title>Akshatha Portfolio</title>
     <link rel="stylesheet" href="style.css">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
 </head>
+
 <body>
 
+    <!-- NAVBAR -->
     <nav>
-        Akshatha | Portfolio
+        <a href="#">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
     </nav>
 
     <div class="container">
 
-        <h1>Akshatha R</h1>
-        <p class="subtitle">Aspiring Frontend Developer | ML Enthusiast</p>
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <img src="profile.jpg" class="profile">
+            <h1>Hi, I'm Akshatha 👋</h1>
+            <p>Frontend Developer | ML Enthusiast</p>
+
+            <a href="https://github.com/akshathaalape2004" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/akshatha-alape-b9840534a" target="_blank">LinkedIn</a>
+        </section>
 
         <!-- ABOUT -->
         <section>
@@ -25,8 +42,8 @@
             </p>
         </section>
 
-        <!-- PROJECTS (MOST IMPORTANT) -->
-        <section>
+        <!-- PROJECTS -->
+        <section id="projects">
             <h2>Projects</h2>
             <div class="project">
                 <h3>Automated Deepfake Image Detection (Ongoing)</h3>
@@ -60,7 +77,7 @@
             </ul>
         </section>
 
-        <!-- EDUCATION (SHORT) -->
+        <!-- EDUCATION -->
         <section>
             <h2>Education</h2>
             <p><strong>BE in Computer Science Engineering</strong><br>
@@ -70,14 +87,10 @@
         </section>
 
         <!-- CONTACT -->
-        <section class="contact">
+        <section id="contact" class="contact">
             <h2>Contact</h2>
             <p>Email: akshathaalape2004@gmail.com</p>
             <p>Phone: +91 7892817314</p>
-            <p>
-                <a href="https://github.com/akshathaalape2004" target="_blank">GitHub</a> |
-                <a href="https://www.linkedin.com/in/akshatha-alape-b9840534a" target="_blank">LinkedIn</a>
-            </p>
         </section>
 
     </div>
